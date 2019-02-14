@@ -9,7 +9,11 @@ Specification for the expected behaviour of Ego's Auth mechanisms. One of the th
 - [HTTP Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
 # Authenticating and obtaining Authorization with Ego
-Depending on whether or not the subject trying to authenticate is a user or a client application there are different flows to follow. 
+Depending on whether or not the subject trying to authenticate is a user or a client application there are different flows to follow.
+
+**Note:**
+* If ego does not have a record of the user before hand, it will create a record on successful authentication
+* User emails are the business key of the user. For now we only allow identity providers that verify ownership of primary email. 
 
 ## Users and OAuth 2.0 Authorization Code flow. 
 This flow assumes that a user, through the use of a **User Agent** (browser) 
@@ -99,3 +103,4 @@ Example payload of a user JWT:
 ```
 
 ## Applications and OAuth 2.0 Client Credentials Flow
+
