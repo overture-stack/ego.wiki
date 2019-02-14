@@ -50,8 +50,9 @@ User A logs in from portal.superscience.gov using ego.superego.ca gets redirecte
 User B logs in from analytics.bigbrains.on.ca using ego.superego.ca gets redirected back to analytics.bigbrains.on.ca/anotherredirectionpath
 ``` 
 
-Sequence diagram for this will work in ego:
+Sequence diagram for how this will work in ego:
+![](https://user-images.githubusercontent.com/5819985/51861657-c5ff5180-230a-11e9-85f4-ac4100417a08.png)
 
+**Question:** How does ego resolve the correct client redirect when coming back to the `oauth/cb?authorizationcode=` endpoint from the identity provider. 
 
-
-### Applications and OAuth 2.0 Client Credentials flow. 
+**Answer:** Ego creates a session to manage the authentication until it resolves back with the authorization code. On completion, the session cookie is used to look up the correct redirect to the corresponding client_id used in the original request. 
