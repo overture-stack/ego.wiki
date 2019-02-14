@@ -3,6 +3,9 @@ Specification for the expected behaviour of Ego's Auth mechanisms.
 # Concepts
 - [OAuth2.0](https://tools.ietf.org/html/rfc6749)
 - [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication)
+- [JSON Web Token (JWT)](https://tools.ietf.org/html/rfc7519)
+  - https://jwt.io/
+- [HTTP Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
 
 # Authenticating and obtaining Authorization with Ego
 Depending on whether or not the subject trying to authenticate is a user or a client application there are different flows to follow. 
@@ -56,3 +59,40 @@ Sequence diagram for how this will work in ego:
 **Question:** How does ego resolve the correct client redirect when coming back to the `oauth/cb?authorizationcode=` endpoint from the identity provider. 
 
 **Answer:** Ego creates a session to manage the authentication until it resolves back with the authorization code. On completion, the session cookie is used to look up the correct redirect to the corresponding client_id used in the original request. 
+
+### Authorization
+The end result is that the user, through the user-agent can resolve the session for the authentication to obtain their authorization in the form of a JWT. 
+
+Example payload of a user JWT: 
+```json
+{
+  "iat": 1550161320,
+  "exp": 1550247720,
+  "sub": "4bbb67ae-6d41-4620-9b77-4f80e119810b",
+  "iss": "ego",
+  "aud": [],
+  "jti": "71212ef5-48c0-483f-82ea-c9d02e0b834a",
+  "context": {
+    "scope": [
+      "testpolicy.WRITE"
+    ],
+    "user": {
+      "name": "foobar@example.com",
+      "email": "foobar@example.com",
+      "status": "Approved",
+      "firstName": "Foo",
+      "lastName": "Bar",
+      "createdAt": 1549486881327,
+      "lastLogin": 1550161320974,
+      "preferredLanguage": null,
+      "userType": "ADMIN",
+      "permissions": [
+        "testpolicy.WRITE"
+      ]
+    }
+  },
+  "scope": [
+    "testpolicy.WRITE"
+  ]
+}
+```
