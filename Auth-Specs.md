@@ -96,3 +96,5 @@ Example payload of a user JWT:
   ]
 }
 ```
+
+## Applications and OAuth 2.0 Client Credentials Flow
