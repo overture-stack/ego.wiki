@@ -1,4 +1,5 @@
-Specification for the expected behaviour of Ego's Auth mechanisms. 
+Specification for the expected behaviour of Ego's Auth mechanisms. One of the things to keep in mind, is that **Ego is both an Authorization Server and a Resource Server**
+
 
 # Concepts
 - [OAuth2.0](https://tools.ietf.org/html/rfc6749)
