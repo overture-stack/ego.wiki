@@ -1,0 +1,1 @@
+Specification for the expected behaviour of Ego's Auth mechanisms. 
