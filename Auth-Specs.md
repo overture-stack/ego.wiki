@@ -158,3 +158,22 @@ Example payload of an application JWT:
   }
 }
 ```
+
+## API Keys (ICGC Access Tokens) and Basic Auth
+In order for Ego to be backwards compatible with the requirements of ICGC, it needs to be able to issue API Keys (Access Tokens) that can be used by other tools such as [SONG](https://github.com/overture-stack/SONG) and [Score](https://github.com/overture-stack/score). They are meant to be used as Bearer tokens, however they are not JWTs. 
+
+The following endpoints are for these API Keys:
+* POST /o/check_token
+* DELETE /o/token
+* GET /o/token
+* POST /o/token
+
+These endpoints are protected with Basic auth.
+
+### Basic Auth
+
+For a given application, with a clientId and clientSecret, to make a request to an endpoint requiring Basic Auth, it requires the following header:
+
+`Authorization: Basic <value>` where `<value>` is the Base64 encoding of `<clientId>:<clientSecret>` 
+
+
