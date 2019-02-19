@@ -177,11 +177,11 @@ For a given application, with a clientId and clientSecret, to make a request to 
 `Authorization: Basic <value>` where `<value>` is the Base64 encoding of `<clientId>:<clientSecret>` 
 
 ## Google and Facebook SDK Logins - Deprecated
-_This functionality is deprecated and is coupled to the google and facebook SDKs. Avoid its use._
+_This functionality is deprecated and is coupled to the google and facebook SDKs. They should not be treated as proper OAuth2.0 implementations. Avoid its use._
 
 The following endpoints allow for the exchange of a google or facebook identity token generated from their JS SDKs to an authenticated and authorized Ego JWT:
 
 * GET /oauth/facebook/token
 * GET /oauth/google/token
 
-Assuming the UI and Ego are configured to use the same google/facebook application credentials, upon logging into either in the browser, the browser can than use these endpoints to login to Ego and obtain a JWT for the user. 
+Assuming the UI and Ego are configured to use the same google or facebook application credentials, upon logging into either in the browser, the browser can than use these endpoints to login to Ego and obtain a JWT for the user. 
