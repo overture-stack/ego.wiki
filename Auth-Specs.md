@@ -16,7 +16,7 @@ Depending on whether or not the subject trying to authenticate is a user or a cl
 * User emails are the business key of the user. For now we only allow identity providers that verify ownership of primary email. 
 
 ## Users and OAuth 2.0 Authorization Code flow. 
-This flow assumes that a user, through the use of a **User Agent** (browser) 
+This flow assumes that a user, through the use of a **User Agent** (browser) will be making requests.
 
 Diagram from the OAuth2.0 RFC:
 ```
@@ -103,4 +103,58 @@ Example payload of a user JWT:
 ```
 
 ## Applications and OAuth 2.0 Client Credentials Flow
+The client credentials flow is a simple flow designed to allow for applications to obtain access tokens.
 
+Diagram from the OAuth2.0 RFC:
+```
+  +--------+                                           +---------------+
+  |        |--(A)------- Authorization Grant --------->|               |
+  |        |                                           |               |
+  |        |<-(B)----------- Access Token -------------|               |
+  |        |               & Refresh Token             |               |
+  |        |                                           |               |
+  |        |                            +----------+   |               |
+  |        |--(C)---- Access Token ---->|          |   |               |
+  |        |                            |          |   |               |
+  |        |<-(D)- Protected Resource --| Resource |   | Authorization |
+  | Client |                            |  Server  |   |     Server    |
+  |        |--(E)---- Access Token ---->|          |   |               |
+  |        |                            |          |   |               |
+  |        |<-(F)- Invalid Token Error -|          |   |               |
+  |        |                            +----------+   |               |
+  |        |                                           |               |
+  |        |--(G)----------- Refresh Token ----------->|               |
+  |        |                                           |               |
+  |        |<-(H)----------- Access Token -------------|               |
+  +--------+           & Optional Refresh Token        +---------------+
+
+```
+
+This is the primary flow for authenticating and authorizing applications in Ego. 
+
+### Authorization
+The end result is that the application is returned a JWT with which it can pass in the authorization header as a Bearer token for subsequent requests. 
+
+Example payload of an application JWT: 
+```json
+{
+  "iat": 1550590969,
+  "exp": 1550677369,
+  "sub": "0fb26924-37da-45ae-b212-80be975a5fd4",
+  "iss": "ego",
+  "aud": [
+    "some app"
+  ],
+  "jti": "8fb26f94-63fb-43c6-85f2-788d5210c260",
+  "context": {
+    "application": {
+      "name": "some app",
+      "clientId": "abc123",
+      "redirectUri": "http://localhost:3501",
+      "description": "My application",
+      "status": "Approved",
+      "applicationType": "ADMIN"
+    }
+  }
+}
+```
