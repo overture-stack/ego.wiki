@@ -185,3 +185,24 @@ The following endpoints allow for the exchange of a google or facebook identity 
 * GET /oauth/google/token
 
 Assuming the UI and Ego are configured to use the same google or facebook application credentials, upon logging into either in the browser, the browser can than use these endpoints to login to Ego and obtain a JWT for the user. 
+
+# Test Scenarios
+
+Minimum required test coverage:
+
+* Social Logins (OAuth2.0 SSO)
+  1. User login with Google, obtains JWT
+  2. User login with Facebook, obtains JWT
+  3. User login with GitHub, obtains JWT
+  4. User login with LinkedIn, obtains JWT
+* Application Auth
+  1. Application obtains JWT with client credentials flow
+* API Keys
+  1. Application uses Basic Auth to create API Key on behalf of user.
+  2. Application uses Basic Auth to check API Key
+  3. Application uses Basic Auth to revoke API Key
+* Ego Authorization
+  1. User logs in, is type `USER`, gets 403 on Ego CRUD
+  2. User logs in, is type `ADMIN`, able to get 200 on Ego CRUD
+  3. Application obtains JWT of type `CLIENT`, gets 403 on Ego CRUD
+  4. Application obtains JWT of type `ADMIN`, gets 200 on Ego CRUD
