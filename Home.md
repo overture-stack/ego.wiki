@@ -1,1 +1,1 @@
-Welcome to the ego wiki!
+Welcome to the Ego developer documentation wiki!
