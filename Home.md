@@ -7,7 +7,7 @@ Welcome to the <base> developer documentation wiki. Below is a general template 
 - [Project Overview]()
 - [Getting Started]()
 - [API Documentation]()
-- [Reference]()
+- [Technical Details]()
 - [Troubleshooting]()
 - [Change Log]()
 - [Glossary]()
