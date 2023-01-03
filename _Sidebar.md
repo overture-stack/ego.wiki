@@ -2,7 +2,7 @@
 #### [Project Overview](https://github.com/overture-stack/ego/wiki/Project-Overview)
 #### [Getting Started](https://github.com/overture-stack/ego/wiki/Getting-Started)
 #### [API Documentation](https://github.com/overture-stack/ego/wiki/API-Documentation)
-#### [Reference](https://github.com/overture-stack/ego/wiki/Reference)
+#### [Technical Details](https://github.com/overture-stack/ego/wiki/Reference)
 #### [Troubleshooting](https://github.com/overture-stack/ego/wiki/Troubleshooting)
 #### [Change Log](https://github.com/overture-stack/ego/wiki/Change_Log)
 #### [Glossary](https://github.com/overture-stack/ego/wiki/Glossary)
