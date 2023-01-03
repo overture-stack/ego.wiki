@@ -8,4 +8,4 @@ Include examples of how to use the product or API, including code samples and ex
 
 ## Links
 
-- For more information, see our API reference documentation 
+- For more information, see our [API documentation](https://github.com/overture-stack/ego/wiki/API-Documentation)
