@@ -1,4 +1,4 @@
-*This is a place to reference and link definitions and web pages regarding technical terms and concepts that are relevant to the project. For example, you may be writing and mention [GRCh38.p14](https://github.com/overture-stack/ego/wiki/Glossary#grch38p14-a-standard-reference-genome-used-when-carrying-out-sequence-alignments), instead of explaining it in the text you can link to a glossary definition.*
+*This is a place to reference and link definitions (and web pages) on technical terms and concepts relevant to the project. For example, you may write and mention [GRCh38.p14](https://github.com/overture-stack/ego/wiki/Glossary#grch38p14-a-standard-reference-genome-used-when-carrying-out-sequence-alignments), instead of explaining it in the text you can link to its glossary definition.*
 
 
 
