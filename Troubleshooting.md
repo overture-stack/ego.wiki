@@ -1,8 +1,8 @@
-# Troubleshooting common issues in [x] 
+## Troubleshooting common issues in [x] 
 
 Welcome to the troubleshooting guide for [x]. This guide will provide steps for diagnosing and resolving common issues that developers may encounter when using [x]. 
 
-# Common issues
+## Common issues
 
 - [Common Issue 1](#common-issue-1)
 - [Common Issue 2](#common-issue-2)
@@ -50,11 +50,11 @@ Welcome to the troubleshooting guide for [x]. This guide will provide steps for 
 
 *For each symptom or error message, provide instructions on how to resolve the issue.*
 
-# Best practices
+## Best practices
 
 *Recommendations and best practices for preventing common issues from occurring (system req., updating software, following usage guidelines..)*
 
-# Additional resources
+## Additional resources
 
 *Link to useful resources and support channels*
 
