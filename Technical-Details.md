@@ -1,6 +1,6 @@
 *This section provides a more in-depth technical explanation of how the software works. Here's a general outline for structuring this page*
 
-**Contents**
+## Contents
 
 - [High-level architecute](#High-level-architecute)
 - [Components](#Components)
