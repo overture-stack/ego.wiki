@@ -12,39 +12,39 @@
 - [Security](#Security)
 - [Addtional links](#Addtional-links)
 
-# High level architecture
+## High level architecture
 
 *Describe the overall architecture of the software system, including the main components and how they fit together. You may want to use a diagram or visual to help illustrate.*
 
-# Components
+## Components
 
 *Describe the main components of the software system in more detail, including their functions and responsibilities.*
 
-# Interactions
+## Interactions
 
 *Describe how the different components of the software system interact with each other, including any dependencies or relationships.*
 
-# Integration 
+## Integration 
 
 *Describe how the system or product can be integrated with other systems or products. This can include info on APIs, SDKs, and other integration points.*
 
-# Technologies
+## Technologies
 
-*Describe the technologies or frameworks that are used in the software system, including third-party libraries or tools.*
+*Describe the technologies or frameworks used in the software system, including third-party libraries or tools.*
 
-# Performance
+## Performance
 
 *Discuss the system's or product's performance characteristics, including any factors that can impact performance and how to optimize it.*
 
-# Scalability
+## Scalability
 
 *Discuss the scalability of the software system, including any limitations and how to scale the system to meet increasing demands.*
 
-# Security
+## Security
 
 *Discuss the security features of the software system and how it protects against threats and vulnerabilities.*
 
-# Additional links
+## Additional links
 
 *Forums, support (slack) Etc.*
 
