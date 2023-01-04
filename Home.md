@@ -16,4 +16,4 @@ Welcome to the <base> developer documentation wiki. Below is a general template 
 - [Glossary](https://github.com/overture-stack/ego/wiki/Glossary)
 - [How to cite us](https://github.com/overture-stack/ego/wiki/Citing-us)
 
-These are a few ideas; you may need to adjust the structure based on the specific needs of your project. The most important thing is to make the documentation as clear and comprehensive as possible, so users can easily find the information they need.
+These are a few ideas; you may need to adjust the structure based on the project's specific needs.
