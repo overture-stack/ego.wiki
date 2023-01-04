@@ -7,7 +7,7 @@
 
 If you can't find your answer within the above resources you can contact our support team for assistance. Here's how:
 
-- Join our slack channel: Our support team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
+- Join our Overture [slack channel](http://slack.overture.bio/): Our support team is available on slack from 9 am to 5 pm Eastern Time, Monday to Friday
 - Submit a support request: Use our online support form to request assistance. A member of our support team will get back to you as soon as possible
 
 # Service level agreements:
