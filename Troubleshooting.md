@@ -1,16 +1,52 @@
-# Introduction 
+# Troubleshooting common issues in [x] 
 
-*overview of the troubleshooting page and the issues covered; good to link users to our issues page if they encounter a problem that we don't have documented.*
+Welcome to the troubleshooting guide for [x]. This guide will provide steps for diagnosing and resolving common issues that developers may encounter when using [x]. 
 
-# Symptoms
+# Common issues
+
+- [Common Issue 1](#common-issue-1)
+- [Common Issue 2](#common-issue-2)
+- [Common Issue 3](#common-issue-3)
+
+## Common Issue 1
+
+### Symptoms
 
 *List and describe common symptoms or error messages that users may encounter when using the software.*
 
-# Causes
+### Causes
 
 *For each symptom or error message, describe the possible causes of the issue and how to diagnose the root cause.*
 
-# Solutions
+### Solutions
+
+*For each symptom or error message, provide instructions on how to resolve the issue.*
+
+## Common Issue 2
+
+### Symptoms
+
+*List and describe common symptoms or error messages that users may encounter when using the software.*
+
+### Causes
+
+*For each symptom or error message, describe the possible causes of the issue and how to diagnose the root cause.*
+
+### Solutions
+
+*For each symptom or error message, provide instructions on how to resolve the issue.*
+
+## Common Issue 3
+
+### Symptoms
+
+*List and describe common symptoms or error messages that users may encounter when using the software.*
+
+### Causes
+
+*For each symptom or error message, describe the possible causes of the issue and how to diagnose the root cause.*
+
+### Solutions
 
 *For each symptom or error message, provide instructions on how to resolve the issue.*
 
