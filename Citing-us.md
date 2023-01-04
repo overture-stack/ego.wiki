@@ -6,14 +6,14 @@ Here are some examples of how to cite [x] in different contexts:
 
 - Research paper:
  - APA:
- - MLA
- - Chicago
+ - MLA:
+ - Chicago:
 - Conference Presentation
- - APA
- - MLA
- - Chicago
+ - APA:
+ - MLA:
+ - Chicago:
 - Online article
- - APA
- - MLA
- - Chicago
+ - APA:
+ - MLA:
+ - Chicago:
 
