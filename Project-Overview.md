@@ -25,4 +25,4 @@
 
 *Provide links to other resources related to the project*
 
-*Keep the overview page concise and focused. The goal is to provide a high-level overview of the project. You can provide more in-depth information in the [software architecture section](#software_architechture)*
+*Keep the overview page concise and focused. The goal is to provide a high-level overview of the project. You can provide more in-depth information in the [technical details sections](https://github.com/overture-stack/ego/wiki/technical-details)*
