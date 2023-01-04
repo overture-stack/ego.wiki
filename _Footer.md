@@ -1,1 +1,1 @@
-*Are we missing anything? Have found a typo?* ***[let us know!](https://github.com/overture-stack/ego/issues)***
+*Are we missing anything? Found a typo?* ***[Let us know!](https://github.com/overture-stack/ego/issues)***
