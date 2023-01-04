@@ -32,7 +32,7 @@
 
 *Describe the technologies or frameworks that are used in the software system, including third-party libraries or tools.*
 
-# Performnance
+# Performance
 
 *Discuss the system's or product's performance characteristics, including any factors that can impact performance and how to optimize it.*
 
