@@ -8,4 +8,4 @@
 #### [Glossary](https://github.com/overture-stack/ego/wiki/Glossary)
 #### [Community](https://github.com/overture-stack/ego/wiki/Community)
 #### [Support](https://github.com/overture-stack/ego/wiki/Support)
-#### [Cite Us](https://github.com/overture-stack/ego/wiki/Citing_us)
+#### [Cite Us](https://github.com/overture-stack/ego/wiki/Citing-us)
