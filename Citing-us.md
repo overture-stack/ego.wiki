@@ -4,7 +4,7 @@ The Overture team is part of Ontario's Institute for Cancer Research (OICR); a c
 
 Here are some examples of how to cite [x] in different contexts:
 
-- Research paper:
+- Research paper
  - APA:
  - MLA:
  - Chicago:
